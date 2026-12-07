@@ -14,13 +14,13 @@ Otomasi penyediaan arsitektur web multi-tier (Nginx Reverse Proxy -> Python Back
 
 | :--- | :--- | :--- | :--- |
 
-| 1 | \[Nama Anggota 1 / NIM] | Integrator \& Master Installer | `deploy.sh` |
+| 1 | \[Ahmad Dzaky Amanullah Amin/21116152610004] | Integrator \& Master Installer | `deploy.sh` |
 
-| 2 | \[Nama Anggota 2 / NIM] | Provisioning \& Dependensi | `scripts/01\_setup\_users.sh`, `scripts/02\_install\_deps.sh`, `env.example` |
+| 2 | \[Christio Octarian Aditya/21116152610024 ] | Provisioning \& Dependensi | `scripts/01\_setup\_users.sh`, `scripts/02\_install\_deps.sh`, `env.example` |
 
-| 3 | \[Nama Anggota 3 / NIM] | Systemd \& Gateway Nginx | `systemd/webapp.service`, `configs/nginx.conf.template`, `scripts/04\_deploy\_services.sh` |
+| 3 | \[Aqtabian Dhiyaul haq al alim/21116152610018] | Systemd \& Gateway Nginx | `systemd/webapp.service`, `configs/nginx.conf.template`, `scripts/04\_deploy\_services.sh` |
 
-| 4 | \[Nama Kamu / NIM] | Keamanan, Dokumentasi \& QA Git | `scripts/03\_configure\_sec.sh`, `tests/health\_check.sh`, `README.md` |
+| 4 | \[Adhika Farindra Putra/21116152610002] | Keamanan, Dokumentasi \& QA Git | `scripts/03\_configure\_sec.sh`, `tests/health\_check.sh`, `README.md` |
 
 
 
