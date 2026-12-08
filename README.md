@@ -7,7 +7,7 @@ Repositori ini berisi kumpulan skrip Bash terstruktur untuk melakukan instalasi 
 | No | Nama / NIM | Akun GitHub | Peran | File Tanggung Jawab |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Ahmad Dzaky Amanullah Amin / 21116152610004 | `@ahmaddzaky0411-max` | Integrator & Master Installer | `deploy.sh` |
-| 2 | Christio Octarian Aditya / 21116152610024 | `@[username-anggota-2]` | Provisioning & Dependensi | `scripts/01_setup_users.sh`, `scripts/02_install_deps.sh`, `env.example` |
+| 2 | Christio Octarian Aditya / 21116152610024 | `@christiooctarian` | Provisioning & Dependensi | `scripts/01_setup_users.sh`, `scripts/02_install_deps.sh`, `env.example` |
 | 3 | Aqtabian Dhiyaul haq al alim / 21116152610018 | `@aqtabian2007-lab` | Systemd & Gateway Nginx | `systemd/webapp.service`, `configs/nginx.conf.template`, `scripts/04_deploy_services.sh` |
 | 4 | Adhika Farindra Putra / 21116152610002 | `@dhkcmx-creator` | Keamanan, Dokumentasi & QA | `scripts/03_configure_sec.sh`, `tests/health_check.sh`, `README.md` |
 
